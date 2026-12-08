@@ -1,16 +1,15 @@
-## Hi there 👋
+# Rudra Thakkar
 
-<!--
-**RudraThakkar-code/RudraThakkar-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Biotechnology undergraduate | Bioinformatics and computational biology**
 
-Here are some ideas to get you started:
+I build tools around problems I run into as a biotechnology student. I’m currently exploring how code can make it easier to practise for exams and work with biological data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project: BioQuest
+
+[**Explore BioQuest**](https://github.com/RudraThakkar-code/BioQuest) · [GATE BT 2027 update](https://github.com/RudraThakkar-code/BioQuest/tree/gate-2027-update)
+
+I built BioQuest to practise for GATE Biotechnology in a timed, computer-based exam format. It supports multiple-choice, multiple-select and numerical-answer questions. After each test, I can review mistakes and use the results to plan what to revise next.
+
+**Stack:** Java, Spring Boot, JavaScript and JSON.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/rudra-thakkar-779224315/)
